@@ -1,0 +1,1629 @@
+{
+  "schemaVersion": 1,
+  "woodPairings": [
+    {
+      "food": "Sockeye salmon",
+      "wood": "Alder",
+      "note": "A traditional, mild wood pairing for salmon; flavor preference only, not a food-safety control."
+    },
+    {
+      "food": "Sockeye salmon",
+      "wood": "Apple",
+      "note": "Fruitwood option for a lighter smoke profile; flavor suggestion only."
+    },
+    {
+      "food": "Cream cheese",
+      "wood": "Cherry",
+      "note": "Traeger Kitchen uses cherry pellets in its cherry and black pepper cream-cheese recipe."
+    },
+    {
+      "food": "Cream cheese",
+      "wood": "Apple",
+      "note": "Milder fruitwood option described by Traeger as suitable for cream cheese."
+    },
+    {
+      "food": "Pistachios",
+      "wood": "Pecan",
+      "note": "Suggested flavor experiment; not yet a validated recipe."
+    },
+    {
+      "food": "Macadamia nuts",
+      "wood": "Maple",
+      "note": "Suggested flavor experiment; not yet a validated recipe."
+    },
+    {
+      "food": "Chex Mix",
+      "wood": "Maple-Hickory-Cherry",
+      "note": "Suggested flavor experiment; not yet a validated recipe."
+    },
+    {
+      "food": "Mixed nuts",
+      "wood": "Pecan",
+      "note": "Traeger Kitchen selects pecan for its mixed-nut recipe; flavor pairing only."
+    },
+    {
+      "food": "Mixed nuts",
+      "wood": "Hickory",
+      "note": "Traeger Kitchen selects hickory for its savory smoked-nut recipe; flavor pairing only."
+    },
+    {
+      "food": "Chex Party Mix",
+      "wood": "Hickory",
+      "note": "Traeger Kitchen selects hickory for its Chex Party Mix; flavor pairing only."
+    },
+    {
+      "food": "Sea salt",
+      "wood": "Apple",
+      "note": "Suggested by Pit Boss Kitchen; flavor preference only."
+    },
+    {
+      "food": "Sea salt",
+      "wood": "Hickory",
+      "note": "Suggested by Pit Boss Kitchen; flavor preference only."
+    },
+    {
+      "food": "Sea salt",
+      "wood": "Mesquite",
+      "note": "Suggested by Pit Boss Kitchen; flavor preference only."
+    },
+    {
+      "food": "String cheese",
+      "wood": "Apple",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Cheddar",
+      "wood": "Hickory",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Gouda",
+      "wood": "Cherry",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Smoked ice",
+      "wood": "Cherry",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Smoked ice",
+      "wood": "Maple",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Olive oil",
+      "wood": "Apple",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Dry spices",
+      "wood": "Apple",
+      "note": "Flavor suggestion only."
+    },
+    {
+      "food": "Peppercorns",
+      "wood": "Hickory",
+      "note": "Flavor suggestion only."
+    },
+    {
+      "food": "Paprika",
+      "wood": "Apple",
+      "note": "Flavor suggestion only."
+    },
+    {
+      "food": "Chocolate",
+      "wood": "Cherry",
+      "note": "Mild fruitwood flavor suggestion."
+    },
+    {
+      "food": "Chocolate",
+      "wood": "Apple",
+      "note": "Mild fruitwood flavor suggestion."
+    },
+    {
+      "food": "Pretzels",
+      "wood": "Apple",
+      "note": "Suggested flavor pairing only."
+    },
+    {
+      "food": "Party mix",
+      "wood": "Pecan",
+      "note": "Suggested flavor pairing only."
+    },
+    {
+      "food": "Brown sugar",
+      "wood": "Pecan",
+      "note": "Suggested flavor pairing only."
+    },
+    {
+      "food": "Granulated sugar",
+      "wood": "Apple",
+      "note": "Suggested flavor pairing only."
+    },
+    {
+      "food": "String cheese",
+      "wood": "Cherry",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "String cheese",
+      "wood": "Maple",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Cheddar",
+      "wood": "Apple",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Gouda",
+      "wood": "Apple",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Swiss",
+      "wood": "Maple",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Pepper Jack",
+      "wood": "Pecan",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Pistachios",
+      "wood": "Hickory",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Macadamia nuts",
+      "wood": "Apple",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Party mix",
+      "wood": "Maple-Hickory-Cherry",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Party mix",
+      "wood": "Hickory",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Pretzels",
+      "wood": "Pecan",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Brown sugar",
+      "wood": "Maple",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Smoked ice",
+      "wood": "Apple",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Sockeye salmon",
+      "wood": "Maple",
+      "note": "Suggested flavor pairing; not a safety rating."
+    },
+    {
+      "food": "Butter",
+      "wood": "Maple",
+      "note": "Suggested flavor pairing only."
+    },
+    {
+      "food": "Butter",
+      "wood": "Apple",
+      "note": "Suggested flavor pairing only."
+    },
+    {
+      "food": "Butter",
+      "wood": "Cherry",
+      "note": "Suggested flavor pairing only."
+    },
+    {
+      "food": "Butter",
+      "wood": "Pecan",
+      "note": "Suggested flavor pairing only."
+    },
+    {
+      "food": "Butter",
+      "wood": "Hickory",
+      "note": "Suggested flavor pairing only."
+    },
+    {
+      "food": "Deviled eggs",
+      "wood": "Pecan",
+      "note": "Flavor suggestion only."
+    },
+    {
+      "food": "Deviled eggs",
+      "wood": "Apple",
+      "note": "Flavor suggestion only."
+    },
+    {
+      "food": "Deviled eggs",
+      "wood": "Cherry",
+      "note": "Flavor suggestion only."
+    }
+  ],
+  "safety": [
+    {
+      "title": "Smoke is flavor, not preservation",
+      "body": "Think of smoked ingredients as their original foods with extra flavor.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://www.uaf.edu/ces/publications/database/food/smoking-fish.php",
+          "label": "University of Alaska Fairbanks — Smoking Fish at Home"
+        },
+        {
+          "url": "https://www.uaf.edu/ces/publications/database/food/mailing-alaska-fish.php",
+          "label": "University of Alaska Fairbanks — Mailing Alaska Fish"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "What changes?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Smoke changes taste and aroma. Ordinary home smoking and light brining do not establish shelf stability."
+        },
+        {
+          "type": "heading",
+          "text": "What stays the same?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Keep dry ingredients dry and follow recipe storage guidance.",
+            "Keep smoked dairy refrigerated as directed.",
+            "Keep smoked fish refrigerated below 38°F for the UAF method or frozen, even if vacuum-packed."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Smoke intensity and saltiness are not measures of storage life."
+        }
+      ],
+      "relatedRecipes": [
+        "hot-smoked-alaskan-sockeye-salmon",
+        "cold-smoked-cheese"
+      ]
+    },
+    {
+      "title": "Keep seafood cold during preparation and storage",
+      "body": "The UAF smoked-fish method uses a stricter temperature target than ordinary seafood storage.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely",
+          "label": "FDA — Selecting and Serving Fresh and Frozen Seafood Safely"
+        },
+        {
+          "url": "https://www.uaf.edu/ces/publications/database/food/smoking-fish.php",
+          "label": "University of Alaska Fairbanks — Smoking Fish at Home"
+        },
+        {
+          "url": "https://www.fda.gov/media/164194/download",
+          "label": "FDA Food Code 2022 — section 3-501.13(E), reduced-oxygen packaged fish"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Temperature guide",
+          "columns": [
+            "Stage",
+            "Target"
+          ],
+          "rows": [
+            [
+              "Ordinary refrigerated seafood",
+              "40°F or below"
+            ],
+            [
+              "UAF fish preparation and storage",
+              "Below 38°F"
+            ],
+            [
+              "UAF brine before use",
+              "38°F or below"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "From freezer to smoker"
+        },
+        {
+          "type": "paragraph",
+          "text": "Remove vacuum packaging before refrigerator thawing. Check the refrigerator temperature with a thermometer, and keep fish below 38°F during preparation. Refrigerate or freeze the finished batch promptly."
+        }
+      ],
+      "relatedRecipes": [
+        "hot-smoked-alaskan-sockeye-salmon"
+      ]
+    },
+    {
+      "title": "Prevent raw-to-cooked cross-contamination",
+      "body": "Keep a separate landing spot for finished smoked fish.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely",
+          "label": "FDA — Seafood handling and separation for safety"
+        },
+        {
+          "url": "https://www.uaf.edu/ces/publications/database/food/smoking-fish.php",
+          "label": "University of Alaska Fairbanks — Smoking Fish at Home"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Set up two stations"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Raw fish: brining container, preparation board and raw-fish tray.",
+            "Finished fish: separate tray and utensils for cooling and serving."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Wash and sanitize shared equipment between raw fish and ready-to-eat foods, particularly the mesh tray used for cheese, nuts and snacks."
+        }
+      ],
+      "relatedRecipes": [
+        "hot-smoked-alaskan-sockeye-salmon",
+        "cold-smoked-cheese"
+      ]
+    },
+    {
+      "title": "Cold-smoked fish is not cooked",
+      "body": "Cold-smoked salmon remains raw. The traditional fish cold-smoking process takes place at temperatures that allow bacterial growth.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://www.uaf.edu/ces/publications/database/food/smoking-fish.php",
+          "label": "University of Alaska Fairbanks — Smoking Fish at Home"
+        },
+        {
+          "url": "https://www.fda.gov/files/food/published/Fish-and-Fishery-Products-Hazards-and-Controls-Guidance-Chapter-5-Download.pdf",
+          "label": "FDA — Fish and Fishery Products Hazards and Controls Guidance, Chapter 5"
+        }
+      ],
+      "relatedRecipes": [
+        "hot-smoked-alaskan-sockeye-salmon",
+        "smoked-salmon-dill-spread"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Why sockeye is different"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ordinary freezer history, brining and smoke do not establish safety for raw wild-caught salmon. The cold-smoking techniques for salt and cheese are not interchangeable with fish processing."
+        },
+        {
+          "type": "heading",
+          "text": "Try hot-smoked sockeye instead"
+        },
+        {
+          "type": "paragraph",
+          "text": "The linked UAF method combines brining, drying and measured heat treatment. Use the finished chilled salmon in a dill spread or on a bagel."
+        }
+      ]
+    },
+    {
+      "title": "Serve perishable food promptly",
+      "body": "For a party platter, serve smaller portions and replenish from the fridge.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely",
+          "label": "FDA — Serving seafood safely"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Make serving easy"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Keep chilled fish, cheese and spreads on ice as needed.",
+            "Set out a small bowl of spread and refill as guests arrive.",
+            "Keep the rest refrigerated."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Watch cumulative time"
+        },
+        {
+          "type": "paragraph",
+          "text": "Count all time out of refrigeration toward the 2-hour limit, or 1 hour above 90°F. Follow stricter recipe-specific requirements."
+        }
+      ],
+      "relatedRecipes": [
+        "smoked-salmon-dill-spread",
+        "cold-smoked-deviled-eggs"
+      ]
+    },
+    {
+      "title": "Cold-smoking cooked potatoes, eggs and cream",
+      "body": "These ingredients need more temperature control than dry pantry staples.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+          "label": "FoodSafety.gov — Safe food handling"
+        }
+      ],
+      "relatedRecipes": [
+        "cold-smoked-butter",
+        "cold-smoked-deviled-eggs",
+        "cold-smoked-cream"
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Choose your approach",
+          "columns": [
+            "Ingredient",
+            "Approach"
+          ],
+          "rows": [
+            [
+              "Potatoes",
+              "Use smoked butter in your usual cooked potato recipe"
+            ],
+            [
+              "Deviled eggs",
+              "Brief smoke finish, keeping eggs at 40°F or below"
+            ],
+            [
+              "Heavy cream",
+              "Hold at 40°F or below continuously; cook immediately"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For perishables, count cumulative unrefrigerated time and discard at 2 hours (1 hour above 90°F). For experimental cream, discard immediately if temperature control fails. Cold smoke does not cook the food."
+        }
+      ]
+    },
+    {
+      "title": "Temperature and airflow are separate controls",
+      "body": "A grill can have excellent airflow and still be too warm for the food inside.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/handling-food-safely-while-eating-outdoors",
+          "label": "FDA — Outdoor food handling"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Measure two temperatures"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Chamber temperature tells you how warm the smoking environment is.",
+            "Food temperature tells you whether a chilled ingredient is staying cold."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Temperature targets",
+          "columns": [
+            "Food",
+            "Target"
+          ],
+          "rows": [
+            [
+              "Sea salt",
+              "Chamber at 80°F or below for this recipe"
+            ],
+            [
+              "Chilled perishables",
+              "Food at 40°F or below"
+            ],
+            [
+              "Experimental smoked cream",
+              "40°F or below continuously; discard if control fails"
+            ],
+            [
+              "UAF smoked fish",
+              "Follow its separate below-38°F storage and preparation requirements"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "If the temperature rises"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use a separate ice pan where the recipe permits. Stop if you cannot maintain the required temperature. Count cumulative unrefrigerated time for perishables and discard at 2 hours (1 hour above 90°F), or sooner when the recipe requires it. Smoke color and timer completion do not establish safety."
+        }
+      ],
+      "relatedRecipes": [
+        "cold-smoked-sea-salt",
+        "cold-smoked-cheese",
+        "cold-smoked-cream"
+      ]
+    },
+    {
+      "title": "Packaging and sharing smoked food",
+      "body": "A jar of smoked salt or a bag of party mix makes an easy gift.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely",
+          "label": "USDA — Safe leftover handling"
+        },
+        {
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/handling-food-safely-while-eating-outdoors",
+          "label": "FDA — Outdoor food handling"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Packing ideas",
+          "columns": [
+            "Food",
+            "Packaging"
+          ],
+          "rows": [
+            [
+              "Salt and dry rubs",
+              "Dry sealed jar"
+            ],
+            [
+              "Party mix and nuts",
+              "Airtight bag or container after cooling"
+            ],
+            [
+              "Cheese and spreads",
+              "Covered container in an insulated cooler"
+            ],
+            [
+              "Hot-smoked sockeye",
+              "Chilled or frozen packaging"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Add a batch label"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Ingredient and wood",
+            "Batch date",
+            "Allergens and storage instructions"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Transport chilled foods at 40°F or below, or below 38°F for UAF smoked fish. Ordinary cooked leftovers should be refrigerated within 2 hours (1 hour above 90°F) and used within 3–4 days or frozen; follow stricter recipe limits. Vacuum packaging does not make smoked food shelf-stable."
+        }
+      ],
+      "relatedRecipes": [
+        "cold-smoked-sea-salt",
+        "smoked-chex-party-mix",
+        "hot-smoked-alaskan-sockeye-salmon"
+      ]
+    },
+    {
+      "title": "Label ingredients and allergens",
+      "body": "A small ingredient label makes homemade gifts easier to share.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://www.fda.gov/consumers/consumer-updates/have-food-allergies-read-label",
+          "label": "FDA — Have Food Allergies? Read the Label"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "What to include"
+        },
+        {
+          "type": "list",
+          "items": [
+            "List ingredients from the actual products used.",
+            "Name specific nuts and fish.",
+            "Check seasoning blends and sauces for hidden allergens.",
+            "Disclose possible cross-contact from shared smoking equipment."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Nine major US allergens"
+        },
+        {
+          "type": "paragraph",
+          "text": "Milk, eggs, fish, crustacean shellfish, tree nuts, peanuts, wheat, soy and sesame. Do not promise allergen-free food from shared equipment."
+        }
+      ],
+      "relatedRecipes": []
+    },
+    {
+      "title": "Homemade ice cream safety",
+      "body": "A cooked custard reduces the risk from raw eggs in homemade ice cream.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/enjoying-homemade-ice-cream-without-risk-salmonella-infection",
+          "label": "FDA — Homemade ice cream safety"
+        }
+      ],
+      "relatedRecipes": [
+        "cold-smoked-cream",
+        "cold-smoked-chocolate"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Choose your base"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Cooked custard: heat the egg base to 160°F and chill thoroughly before churning.",
+            "No-cook version: use commercially pasteurized eggs suitable for uncooked recipes.",
+            "Use pasteurized dairy. Freezing does not kill Salmonella."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Add a little smoke"
+        },
+        {
+          "type": "paragraph",
+          "text": "Smoked nuts or chocolate are the easiest additions. For the experimental smoked cream variation, keep cream at 40°F or below continuously and use immediately in a cooked custard; discard if temperature control fails."
+        }
+      ]
+    },
+    {
+      "title": "Build a freezer pantry with portion trays",
+      "body": "Put those Souper Cubes to work. Freeze smoked ingredients in the amounts you normally reach for when cooking.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://extension.illinois.edu/food-safety/freezer-storage",
+          "label": "Illinois Extension — Freezer Storage"
+        },
+        {
+          "url": "https://food.unl.edu/free-resource/food-storage/",
+          "label": "UNL Extension — Home Food Storage"
+        },
+        {
+          "url": "https://extension.illinois.edu/food-preservation/freezing-faq",
+          "label": "Illinois Extension — Freezing FAQ"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Suggested portions",
+          "columns": [
+            "Ingredient",
+            "Portion",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Plain smoked butter",
+              "¼ cup",
+              "Mashed potatoes or party mix"
+            ],
+            [
+              "Shredded hard cheese",
+              "½ cup",
+              "Sauces or casseroles"
+            ],
+            [
+              "Dry smoked nuts",
+              "1 cup",
+              "Baking or ice cream"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Freeze and label"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Portion promptly into covered freezer-safe trays, leaving room for expansion.",
+            "Once solid, transfer to airtight freezer packaging.",
+            "Label ingredient, wood, portion and date. Store at 0°F or below and thaw in the refrigerator."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Quality reference"
+        },
+        {
+          "type": "table",
+          "caption": "Ordinary unsmoked food freezer quality",
+          "columns": [
+            "Food",
+            "Quality window"
+          ],
+          "rows": [
+            [
+              "Butter",
+              "6–9 months"
+            ],
+            [
+              "Shredded cheese",
+              "3–4 months"
+            ],
+            [
+              "Salted nuts",
+              "6–8 months"
+            ],
+            [
+              "Unsalted nuts",
+              "9–12 months"
+            ],
+            [
+              "Heavy cream",
+              "2–4 months"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These are ordinary unsmoked food quality references, not tested storage periods for smoked batches. Freezing does not sanitize food. For experimental smoked cream, cook it immediately and freeze the finished sauce instead."
+        }
+      ],
+      "relatedRecipes": [
+        "cold-smoked-butter",
+        "cold-smoked-cheese",
+        "cold-smoked-ready-to-eat-nuts",
+        "cold-smoked-cream"
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "title": "Food thermometer and measuring the fish",
+      "body": "For the UAF hot-smoked sockeye method, the important number is the temperature inside the fish, not the grill display.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://www.uaf.edu/ces/publications/database/food/smoking-fish.php",
+          "label": "University of Alaska Fairbanks — Smoking Fish at Home"
+        },
+        {
+          "url": "https://wpcdn.web.wsu.edu/wp-extension/uploads/sites/2053/2021/06/Smoking-Fish-at-Home-Safely-PNW0238.pdf",
+          "label": "Pacific Northwest Extension — Smoking Fish at Home—Safely"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Measure the thickest piece"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Insert a food thermometer into the thickest portion.",
+            "Follow the full UAF smoking schedule until the fish reaches 160°F internally.",
+            "Hold the internal temperature at 160°F or higher for at least 30 minutes."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "If the grill cannot finish the job"
+        },
+        {
+          "type": "paragraph",
+          "text": "The UAF method includes a 300°F oven finish. Follow its full instructions and maintain the same measured internal temperature and hold time. Appearance, flaking and elapsed time are not substitutes for the thermometer."
+        }
+      ],
+      "relatedRecipes": [
+        "hot-smoked-alaskan-sockeye-salmon"
+      ]
+    },
+    {
+      "title": "Brining fish",
+      "body": "A measured brine seasons sockeye evenly and is part of the UAF hot-smoking method.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://www.uaf.edu/ces/publications/database/food/smoking-fish.php",
+          "label": "University of Alaska Fairbanks — Smoking Fish at Home"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Mix the brine"
+        },
+        {
+          "type": "list",
+          "items": [
+            "1½ lb pure non-iodized salt per gallon of water",
+            "3 parts brine to 1 part fish by weight",
+            "Chill brine to 38°F or below"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Choose your salt"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use pure kosher, pickling/canning, dairy, vacuum-dried or flake salt suitable for brining. UAF advises against rock salt, sea salt, iodized salt and home use of curing salts or nitrites."
+        },
+        {
+          "type": "heading",
+          "text": "Time the batch"
+        },
+        {
+          "type": "table",
+          "caption": "UAF brining method",
+          "columns": [
+            "Brine time",
+            "After brining"
+          ],
+          "rows": [
+            [
+              "20 minutes to under 1 hour",
+              "Rinse"
+            ],
+            [
+              "1–3 hours",
+              "Soak in fresh water for 30–60 minutes"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Use fresh brine for each batch. Follow the full sockeye recipe for drying and smoking; do not substitute a signature rub for the brine."
+        }
+      ],
+      "relatedRecipes": [
+        "hot-smoked-alaskan-sockeye-salmon"
+      ]
+    },
+    {
+      "title": "Outdoor grill and smoke tube",
+      "body": "A compatible outdoor grill or smoker can supply controlled cooking heat. A smoke tube supplies additional smoke.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://www.uaf.edu/ces/publications/database/food/smoking-fish.php",
+          "label": "University of Alaska Fairbanks — Smoking Fish at Home"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Smoking methods",
+          "columns": [
+            "Method",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Cold smoking",
+              "Adds flavor without cooking. Follow food-specific temperature limits."
+            ],
+            [
+              "Hot smoking",
+              "Uses controlled heat and smoke to cook food according to its recipe."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Choose the right setup"
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow both manuals. Confirm that the grill and smoke tube manufacturers permit this setup with the grill heat off before cold smoking. A smoke tube alone cannot provide the measured heat treatment required for hot-smoked fish or preserve food."
+        },
+        {
+          "type": "heading",
+          "text": "For hot-smoked salmon"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use a grill or smoker capable of the full linked UAF temperature schedule and measure internal fish temperature."
+        }
+      ],
+      "relatedRecipes": [
+        "hot-smoked-alaskan-sockeye-salmon",
+        "cold-smoked-sea-salt"
+      ]
+    },
+    {
+      "title": "Make your own smoked seasoning blends",
+      "body": "Smoke spices individually so you can control the balance of each rub.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://www.homedepot.com/catalog/pdfImages/0e/0ea3dee6-c3f4-4f20-86d7-776ce417df04.pdf",
+          "label": "A-MAZE-N manual — dry smoked seasonings and storage"
+        }
+      ],
+      "relatedRecipes": [
+        "cold-smoked-dry-spices"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Mix a small test batch"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Choose dry spices and smoke them separately using the master recipe.",
+            "Measure the blend in parts by volume; use teaspoons for a small trial.",
+            "Taste on a familiar dish and adjust one ingredient at a time.",
+            "Label the blend, wood and date. Store dry and airtight."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Five blends to explore"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Steakhouse — pepper, garlic and onion",
+            "Sweet BBQ — brown sugar and paprika",
+            "Sweet Heat — brown sugar, paprika and cayenne",
+            "Smoky Garlic — garlic, onion and pepper",
+            "Salmon finishing blend — brown sugar, pepper, garlic and dill"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The master recipe contains the exact ratios. These are cooking and finishing seasonings, not curing mixtures or fish brines."
+        }
+      ]
+    },
+    {
+      "title": "Getting Started with Cold Smoking",
+      "body": "Learn how to add smoke flavor without cooking the food.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://images.thdstatic.com/catalog/pdfImages/f5/f5abcca2-de36-4c87-8bd0-99b5d142babb.pdf",
+          "label": "A-MAZE-N smoke tube manual (reference model)"
+        },
+        {
+          "url": "https://food.unl.edu/article/grilling-safely/",
+          "label": "University of Nebraska–Lincoln — Grilling Safely"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "What is cold smoking?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Unlike hot smoking, cold smoking adds wood-fired flavor without cooking the food. Try it with cheese, nuts, seasonings, butter and even ingredients for your favorite desserts."
+        },
+        {
+          "type": "heading",
+          "text": "Why winter is a great time to cold smoke"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cool outdoor temperatures make it easier to keep the smoking chamber cool, especially for cheese, butter and chocolate."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fall and early spring are great, too. During warmer months, try early mornings or ice-assisted cooling when the recipe permits. Even on a cold day, the smoke tube and direct sunlight can warm the chamber, so watch your thermometer and follow each recipe's temperature limits."
+        },
+        {
+          "type": "paragraph",
+          "text": "**There's no need to wait for grilling season. Your cold-smoking season is just getting started!**"
+        },
+        {
+          "type": "heading",
+          "text": "Equipment for cold smoking"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Smoke tube:** Generates smoke independently of the grill's heating system.",
+            "**Stainless steel mesh tray:** Lets smoke circulate around cheese, nuts and snacks.",
+            "**Cooking-grade pellets:** Choose a wood that suits the food, from mild apple to bold mesquite."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Setting up a compatible outdoor grill"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the grill outdoors with the tube securely positioned away from food, grease and heat-sensitive parts. Keep the exhaust clear. Confirm that both manufacturers permit this setup with the grill heating system off before using it."
+        },
+        {
+          "type": "heading",
+          "text": "Choosing your pellets"
+        },
+        {
+          "type": "table",
+          "caption": "Pellet wood flavors",
+          "columns": [
+            "Wood",
+            "Flavor"
+          ],
+          "rows": [
+            [
+              "Apple",
+              "Mild, fruity"
+            ],
+            [
+              "Cherry",
+              "Mild, slightly sweet"
+            ],
+            [
+              "Maple",
+              "Gentle, sweet"
+            ],
+            [
+              "Pecan",
+              "Rich, nutty"
+            ],
+            [
+              "Maple-Hickory-Cherry",
+              "Balanced"
+            ],
+            [
+              "Hickory",
+              "Bold, traditional"
+            ],
+            [
+              "Mesquite",
+              "Strong, earthy"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Start with a mild wood. You can always add more smoke flavor in your next batch."
+        },
+        {
+          "type": "heading",
+          "text": "Getting the smoke going"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fill and light the tube according to its instructions. Once the pellets have established glowing embers, extinguish the initial flame as directed and let the pellets smolder. Stay nearby throughout the session and extinguish the tube according to its manual when finished."
+        },
+        {
+          "type": "heading",
+          "text": "Managing temperature"
+        },
+        {
+          "type": "paragraph",
+          "text": "Even without cooking heat, the tube and outdoor conditions can warm the chamber. Monitor chamber temperature and use ice-assisted cooling where appropriate. Keep perishable foods at 40°F or below and follow each recipe's specific limits."
+        },
+        {
+          "type": "heading",
+          "text": "Finding your favorite flavor"
+        },
+        {
+          "type": "paragraph",
+          "text": "Start with short sessions and small batches. Different foods take on smoke differently. Record the wood, duration, temperatures and flavor in your experiment journal."
+        },
+        {
+          "type": "heading",
+          "text": "Ready to try it?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Smoked sea salt is an easy first experiment. Get familiar with the setup while making something you'll use in everyday cooking."
+        }
+      ],
+      "relatedRecipes": [
+        "cold-smoked-sea-salt"
+      ],
+      "id": "your-first-cold-smoking-session"
+    },
+    {
+      "title": "Lighting and positioning a smoke tube",
+      "body": "A smoke tube works by keeping a small bed of pellets smoldering. The goal is steady smoke, not an open flame.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://images.thdstatic.com/catalog/pdfImages/f5/f5abcca2-de36-4c87-8bd0-99b5d142babb.pdf",
+          "label": "A-MAZE-N smoke tube manual (reference model)"
+        },
+        {
+          "url": "https://food.unl.edu/article/grilling-safely/",
+          "label": "University of Nebraska–Lincoln — Grilling Safely"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Lighting the tube"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Fill with dry food-grade pellets as directed by the tube manufacturer.",
+            "Set the tube on a stable, heat-resistant surface outdoors. Ignite with the specified torch.",
+            "Allow the initial flame to establish embers, then extinguish it as directed. For comparison, the A-MAZE-N reference manual specifies 45 seconds of ignition and 10 minutes of initial flame; your tube may differ.",
+            "Check that the pellets continue smoldering before adding food."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Where to put it"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Keep the tube stable, away from active burners, grease, food drips and heat-sensitive parts.",
+            "Leave the exhaust unobstructed and follow both equipment manuals.",
+            "Use heat-resistant gloves and stay nearby. Never use the tube indoors."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "When you finish"
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow the tube manual for extinguishing and ash disposal. Treat the tube and ash as hot until fully cooled."
+        }
+      ],
+      "relatedRecipes": []
+    },
+    {
+      "title": "Troubleshooting smoke and airflow",
+      "body": "Most smoke-tube problems come down to pellet moisture, ignition, airflow or placement.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://images.thdstatic.com/catalog/pdfImages/f5/f5abcca2-de36-4c87-8bd0-99b5d142babb.pdf",
+          "label": "A-MAZE-N smoke tube manual (reference model)"
+        },
+        {
+          "url": "https://food.unl.edu/article/grilling-safely/",
+          "label": "University of Nebraska–Lincoln — Grilling Safely"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Common problems",
+          "columns": [
+            "Problem",
+            "What to try"
+          ],
+          "rows": [
+            [
+              "Pellets go out",
+              "Check for damp pellets, incomplete ignition or restricted airflow. Remove food to safe storage before relighting according to the manual."
+            ],
+            [
+              "Flames or excessive smoke",
+              "Stop safely and check placement and ventilation before restarting."
+            ],
+            [
+              "Bitter flavor",
+              "Try a milder wood or shorter exposure next time."
+            ],
+            [
+              "Chamber too warm",
+              "Stop the batch when recipe temperature limits cannot be maintained. Move food to appropriate storage."
+            ],
+            [
+              "Tube still burning when food is done",
+              "Remove the food and extinguish the tube as directed; there is no need to use the entire burn."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Keep air moving"
+        },
+        {
+          "type": "paragraph",
+          "text": "Never close all vents to trap smoke. Good airflow does not guarantee a safe food temperature; measure both separately."
+        }
+      ],
+      "relatedRecipes": []
+    },
+    {
+      "title": "Pellet storage and equipment care",
+      "body": "Dry pellets and clean equipment make the next batch easier.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://images.thdstatic.com/catalog/pdfImages/f5/f5abcca2-de36-4c87-8bd0-99b5d142babb.pdf",
+          "label": "A-MAZE-N smoke tube manual (reference model)"
+        },
+        {
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/handling-food-safely-while-eating-outdoors",
+          "label": "FDA — Outdoor food handling"
+        },
+        {
+          "url": "https://food.unl.edu/article/grilling-safely/",
+          "label": "University of Nebraska–Lincoln — Grilling Safely"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before smoking"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Store food-grade pellets in a closed dry container.",
+            "Check the tube and racks for damage, loose wire and cleaning debris.",
+            "Wash food-contact trays, especially after raw meat or fish."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "After smoking"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Extinguish the tube and dispose of ash according to its manual.",
+            "Treat the tube and ash as hot until fully cooled.",
+            "Clean and dry food-contact equipment before storing."
+          ]
+        }
+      ],
+      "relatedRecipes": []
+    },
+    {
+      "title": "Design your own flavor experiments",
+      "body": "The best way to find your favorite smoke flavor is to change one thing at a time.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/handling-food-safely-while-eating-outdoors",
+          "label": "FDA — Outdoor food handling"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Try a side-by-side comparison"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Choose a reviewed recipe, such as sea salt or ready-to-eat nuts.",
+            "Divide into equal portions and keep preparation and safety controls identical.",
+            "Compare one variable, such as apple versus pecan, in separate sessions if necessary.",
+            "Record wood, duration, chamber and food temperatures where relevant, and taste ratings.",
+            "Save the winning combination as a personal recipe."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Keep the experiment about flavor"
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not extend exposure beyond recipe safety limits or change validated cooking or brining requirements. Keep perishable samples chilled."
+        }
+      ],
+      "relatedRecipes": [
+        "cold-smoked-sea-salt",
+        "cold-smoked-ready-to-eat-nuts"
+      ]
+    },
+    {
+      "title": "Outdoor grill and tray setup",
+      "body": "Use a compatible outdoor grill or smoker and a food-safe tray that fits the chamber. Check clearances before lighting.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://images.thdstatic.com/catalog/pdfImages/f5/f5abcca2-de36-4c87-8bd0-99b5d142babb.pdf",
+          "label": "A-MAZE-N smoke tube manual (reference model)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Equipment"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Compatible outdoor grill or smoker",
+            "Smoke tube approved for the setup",
+            "Food-safe tray that fits the chamber",
+            "Cooking-grade pellets specified by the smoke tube manufacturer",
+            "Food thermometer"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Choose the right tray"
+        },
+        {
+          "type": "table",
+          "caption": "Tray choices",
+          "columns": [
+            "Food",
+            "Container"
+          ],
+          "rows": [
+            [
+              "Cheese, nuts, pretzels",
+              "Mesh tray, if pieces cannot fall through"
+            ],
+            [
+              "Salt, sugar, spices",
+              "Shallow solid dry pan"
+            ],
+            [
+              "Oil and water for smoked ice",
+              "Solid food-safe pan"
+            ],
+            [
+              "Chilled cheese or chocolate",
+              "Food tray over a separate ice pan as needed"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Arrange the chamber"
+        },
+        {
+          "type": "paragraph",
+          "text": "Keep the tube stable and away from food, grease and heat-sensitive parts. Keep meltwater out of food. Leave the exhaust clear and monitor the session. Confirm with both manufacturers that the setup can be used with the grill heat off before cold smoking."
+        }
+      ],
+      "relatedRecipes": [
+        "cold-smoked-cheese",
+        "cold-smoked-sea-salt",
+        "cold-smoked-ice"
+      ]
+    },
+    {
+      "title": "Build your smoked pantry",
+      "body": "A little smoke goes a long way. Keep a few smoked staples on hand and add wood-fired flavor to your everyday recipes without firing up the grill every time.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://www.notice-facile.com/en/manual/2044431/a-maze-n%2Bazplt140240122",
+          "label": "A-MAZE-N smoker manual — smoked salt and spices (manual mirror)"
+        },
+        {
+          "url": "https://www.homedepot.com/catalog/pdfImages/0e/0ea3dee6-c3f4-4f20-86d7-776ce417df04.pdf",
+          "label": "A-MAZE-N smoker manual — cold smoking overview"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Start with these staples"
+        },
+        {
+          "type": "table",
+          "caption": "Pantry ideas",
+          "columns": [
+            "Ingredient",
+            "Try it in"
+          ],
+          "rows": [
+            [
+              "Smoked salt",
+              "Popcorn, steak, baked potatoes"
+            ],
+            [
+              "Smoked butter",
+              "Mashed potatoes, oven-baked Chex Mix, corn"
+            ],
+            [
+              "Smoked paprika",
+              "Deviled eggs, chili, BBQ rubs"
+            ],
+            [
+              "Smoked garlic and onion",
+              "Party mix, burgers, dry rubs"
+            ],
+            [
+              "Smoked sugar",
+              "BBQ rubs, cookies, bourbon pecan sauce"
+            ],
+            [
+              "Smoked olive oil",
+              "Finishing vegetables or bread"
+            ],
+            [
+              "Smoked nuts and chocolate",
+              "Homemade ice cream, candy, snack mixes"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Build flavor gradually"
+        },
+        {
+          "type": "paragraph",
+          "text": "Replace one ordinary ingredient with its smoked counterpart. Taste before adding another. Keep a small unsmoked portion for comparison."
+        },
+        {
+          "type": "heading",
+          "text": "Keep a rotation"
+        },
+        {
+          "type": "paragraph",
+          "text": "Label the wood and batch date. Make small batches and follow each recipe's storage guidance. Freeze suitable ingredients in useful portions. Smoked seasonings are for flavor, not substitutes for curing salts or tested brine formulas."
+        }
+      ],
+      "relatedRecipes": [
+        "cold-smoked-sea-salt",
+        "cold-smoked-butter",
+        "cold-smoked-dry-spices",
+        "cold-smoked-sugar",
+        "cold-smoked-olive-oil",
+        "cold-smoked-ready-to-eat-nuts",
+        "cold-smoked-chocolate"
+      ]
+    },
+    {
+      "title": "Smoking & Freeze-Drying",
+      "body": "Two favorite tools, one new flavor experiment. Freeze-dry first, then explore a little smoke on dry vegetables or puffed candy.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/freeze-drying",
+          "label": "Minnesota Extension — Home freeze-drying guidance"
+        },
+        {
+          "url": "https://extension.umaine.edu/food-health/2024/04/25/tips-for-freeze-drying-at-home/",
+          "label": "Maine Extension — Tips for freeze-drying at home"
+        },
+        {
+          "url": "https://hgic.clemson.edu/factsheet/drying-vegetables/",
+          "label": "Clemson Extension — Drying vegetables and powders"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Start with the freeze dryer"
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow your machine's instructions and extension preparation guidance. Some vegetables need blanching before drying. Check the finished batch for residual moisture as directed."
+        },
+        {
+          "type": "heading",
+          "text": "Compare small batches"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Reserve an unsmoked control.",
+            "Smoke a small dry portion away from ash, using a mild wood and the recipe's temperature guidance.",
+            "Compare flavor and texture. Record wood, exposure and conditions."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Moisture changes everything"
+        },
+        {
+          "type": "paragraph",
+          "text": "Freeze-dried foods readily absorb moisture. Avoid humid conditions and condensation; discard contaminated batches. Neither freeze-drying nor cold smoking is a kill step. The combined method has no established shelf-life or post-smoking drying process."
+        },
+        {
+          "type": "heading",
+          "text": "Use and storage"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Experiment",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Vegetable powders",
+              "Use in thoroughly cooked dishes immediately or freeze airtight for later cooked use."
+            ],
+            [
+              "Candy",
+              "Taste promptly; do not package for extended storage or gifting until appropriate guidance is established."
+            ]
+          ]
+        }
+      ],
+      "relatedRecipes": [
+        "cold-smoked-freeze-dried-vegetables",
+        "cold-smoked-freeze-dried-candy"
+      ]
+    },
+    {
+      "title": "Understanding Curing & Smoking Bacon",
+      "body": "Making bacon introduces a new technique: curing pork belly before smoking it. Keep the cure fixed and experiment with the wood and finished slices.",
+      "reviewStatus": "reviewed",
+      "sources": [
+        {
+          "url": "https://extension.oregonstate.edu/catalog/pnw-784-making-cured-bacon-home",
+          "label": "Oregon State University Extension — Making cured bacon at home (PNW 784)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Choose the right curing salt"
+        },
+        {
+          "type": "paragraph",
+          "text": "The OSU recipes specify Curing Salt #1 with 6.25% sodium nitrite. Check the product directions for the exact meat weight. Curing Salt #2 and Himalayan pink salt are not substitutes."
+        },
+        {
+          "type": "heading",
+          "text": "Three distinct stages"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Cure in the refrigerator using the complete published formula.",
+            "Hot-smoke to 160°F internally.",
+            "Chill, slice and cook before serving."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "What about cold-smoked bacon?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Traditional cold-smoked bacon remains uncooked. The OSU home method uses hot smoking instead; do not substitute a cold-smoke session."
+        },
+        {
+          "type": "heading",
+          "text": "Make it your own"
+        },
+        {
+          "type": "paragraph",
+          "text": "Compare apple, maple, cherry, pecan and hickory. Experiment with slice thickness and seasonings during final cooking, not with the cure."
+        }
+      ],
+      "relatedRecipes": [
+        "hot-smoked-homemade-bacon"
+      ]
+    }
+  ]
+}

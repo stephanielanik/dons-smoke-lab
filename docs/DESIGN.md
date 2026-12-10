@@ -1,0 +1,5 @@
+# Design
+Name: Don's Smoke Lab. Tagline: Experiment. Smoke. Share.
+Modern readable interface rather than decorative clutter. Large touch targets (at least 44 CSS px), 16px minimum form input text, safe-area insets, no horizontal scrolling, visible focus and accessible contrast. Use warm cream surfaces, dark brown body text, forest green headings, secondary green primary actions and copper accents. Retain the legacy theme field for backup compatibility. Use labeled bottom navigation with icons and safe-area spacing. Home leads to Recipes, with shortcuts for a new experiment, favorites, and Getting Started. The library uses linked photo cards with independent favorite controls and a separate print selection mode.
+Branding: approved full-color master for home and the header, circular artwork for printing, and dedicated Apple touch and manifest PNGs. See the [branding asset inventory](../assets/README.md) for the palette, type stacks, and exact dimensions.
+Print: Letter and 4x6 layouts, readable typography, page breaks between recipes in collection, no clipped ingredients or safety notes. Physical printer support varies; offer Letter fallback.
